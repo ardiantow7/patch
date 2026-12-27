@@ -1,17 +1,18 @@
-From b973430839acd4ce66b8f907f8ee19a85f7c3e62 Mon Sep 17 00:00:00 2001
+From 20f0ab64f4434755aac97c88dd75d0120dc26b26 Mon Sep 17 00:00:00 2001
 From: kucingoranye <ardiantow04@gmail.com>
-Date: Thu, 29 Oct 2026 11:32:29 +0700
-Subject: [PATCH] Change hook type
+Date: Sun, 27 Dec 2026 20:24:29 +0700
+Subject: [PATCH] hook type
 
+Signed-off-by: kucingoranye <ardiantow04@gmail.com>
 ---
- KernelSU-Next/kernel/supercall/dispatch.c | 4 ++--
- 1 file changed, 2 insertions(+), 2 deletions(-)
+ KernelSU-Next/kernel/supercall/dispatch.c | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
 
 diff --git a/KernelSU-Next/kernel/supercall/dispatch.c b/KernelSU-Next/kernel/supercall/dispatch.c
-index 927240415aa1..f1f6263880a3 100644
+index 5f9cd7c8a859..8541c3cd531c 100644
 --- a/KernelSU-Next/kernel/supercall/dispatch.c
 +++ b/KernelSU-Next/kernel/supercall/dispatch.c
-@@ -548,7 +548,7 @@ static int do_get_hook_mode(void __user *arg)
+@@ -550,7 +550,7 @@ static int do_get_hook_mode(void __user *arg)
  	const char *type = "Kprobes";
  
  #ifndef KSU_KPROBES_HOOK
@@ -20,10 +21,3 @@ index 927240415aa1..f1f6263880a3 100644
  #endif
  
  #if LINUX_VERSION_CODE >= KERNEL_VERSION(4, 13, 0)
-@@ -1123,4 +1123,4 @@ void ksu_supercall_cleanup_state(void)
-         kfree(entry);
-     }
-     up_write(&mount_list_lock);
--}
-\ No newline at end of file
-+}
